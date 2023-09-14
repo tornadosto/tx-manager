@@ -161,20 +161,6 @@ describe('TxManager.EtherscanProvider', () => {
   describe('#transaction', transactionTests)
 })
 
-describe('TxManager.AlchemyProvider', () => {
-  before(async () => {
-    const {
-      network: { name, chainId },
-      options,
-    } = await getOptions()
-    options.chainId = chainId
-    options.provider = new providers.AlchemyProvider(chainId, process.env.ALCHEMY_API_KEY)
-    console.log('AlchemyProvider\n\n', 'network', { name, chainId }, '\n\n')
-    this.manager = new TxManager(options)
-  })
-  describe('#transaction', transactionTests)
-})
-
 describe('TxManager.InfuraProvider', () => {
   before(async () => {
     const {

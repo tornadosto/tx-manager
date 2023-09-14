@@ -2,7 +2,7 @@ import { BigNumberish, providers, Wallet } from 'ethers'
 import { EventEmitter } from 'eventemitter3'
 import { TransactionReceipt } from '@ethersproject/abstract-provider'
 import PromiEvent from 'web3-core-promievent'
-import { GasOracleOptions, GasPriceOracle } from 'gas-price-oracle'
+import { GasOracleOptions, GasPriceOracle } from '@tornado/gas-price-oracle'
 import { Mutex } from 'async-mutex'
 import { Provider } from '@ethersproject/providers'
 

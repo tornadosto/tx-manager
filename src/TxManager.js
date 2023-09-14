@@ -1,6 +1,6 @@
 const ethers = require('ethers')
 const { Mutex } = require('async-mutex')
-const { GasPriceOracle } = require('gas-price-oracle')
+const { GasPriceOracle } = require('@tornado/gas-price-oracle')
 const Transaction = require('./Transaction')
 
 const defaultConfig = {
