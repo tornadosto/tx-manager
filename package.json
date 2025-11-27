@@ -17,7 +17,7 @@
   "keywords": [],
   "author": "Roman Semenov <semenov.roma@gmail.com>",
   "license": "ISC",
-  "repository": "https://git.tornado.ws/tornado-packages/tx-manager.git",
+  "repository": "https://codeberg.org/torndao/tx-manager.git",
   "files": [
     "src/*",
     "index.d.ts"
