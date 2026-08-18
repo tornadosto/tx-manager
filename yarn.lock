@@ -408,10 +408,9 @@
   dependencies:
     defer-to-connect "^1.0.1"
 
-"@tornado/gas-price-oracle@^0.5.3":
+"@tornado/gas-price-oracle@git+https://github.com/tornado-dao/gas-price-oracle.git#5d0d1778954fa11801521dedcfd36c892a881a13":
   version "0.5.3"
-  resolved "https://codeberg.org/api/packages/torndao/npm/%40tornado%2Fgas-price-oracle/-/0.5.3/gas-price-oracle-0.5.3.tgz#2bfecf70437d22e33e8912a04d9e0149bf7b67de"
-  integrity sha512-fHGLKxSMEWY0LtMj8ErRX4NcqTueryYPEmmNzJx+vNydAwx5ecjBQSV4zQPRNPrJdokn5WhLb/1SFGOBqHaSuA==
+  resolved "git+https://github.com/tornado-dao/gas-price-oracle.git#5d0d1778954fa11801521dedcfd36c892a881a13"
   dependencies:
     axios "^0.21.2"
     bignumber.js "^9.0.0"
