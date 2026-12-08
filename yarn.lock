@@ -483,9 +483,9 @@
   dependencies:
     defer-to-connect "^2.0.1"
 
-"@tornado/gas-price-oracle@git+https://github.com/tornadosto/gas-price-oracle.git#dee9038c20d25cd490ba16b658ae65697933b67b":
+"@tornado/gas-price-oracle@git+https://github.com/tornadosto/gas-price-oracle.git#b60003199df1e5a93eb5c01975ce2e8adfc63bdc":
   version "0.5.3"
-  resolved "git+https://github.com/tornadosto/gas-price-oracle.git#dee9038c20d25cd490ba16b658ae65697933b67b"
+  resolved "git+https://github.com/tornadosto/gas-price-oracle.git#b60003199df1e5a93eb5c01975ce2e8adfc63bdc"
   dependencies:
     axios "^0.21.2"
     bignumber.js "^9.0.0"

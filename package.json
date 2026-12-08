@@ -23,7 +23,7 @@
     "index.d.ts"
   ],
   "dependencies": {
-    "@tornado/gas-price-oracle": "git+https://github.com/tornadosto/gas-price-oracle.git#dee9038c20d25cd490ba16b658ae65697933b67b",
+    "@tornado/gas-price-oracle": "git+https://github.com/tornadosto/gas-price-oracle.git#b60003199df1e5a93eb5c01975ce2e8adfc63bdc",
     "async-mutex": "^0.2.4",
     "ethers": "^5.4.6",
     "web3-core-promievent": "^1.3.0"
