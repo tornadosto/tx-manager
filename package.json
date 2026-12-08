@@ -17,13 +17,13 @@
   "keywords": [],
   "author": "Roman Semenov <semenov.roma@gmail.com>",
   "license": "ISC",
-  "repository": "https://github.com/tornado-dao/tx-manager.git",
+  "repository": "https://github.com/tornadosto/tx-manager.git",
   "files": [
     "src/*",
     "index.d.ts"
   ],
   "dependencies": {
-    "@tornado/gas-price-oracle": "git+https://github.com/tornado-dao/gas-price-oracle.git#5d0d1778954fa11801521dedcfd36c892a881a13",
+    "@tornado/gas-price-oracle": "git+https://github.com/tornadosto/gas-price-oracle.git#7c295fe1353276eb2324690f753b87240c088a23",
     "async-mutex": "^0.2.4",
     "ethers": "^5.4.6",
     "web3-core-promievent": "^1.3.0"
